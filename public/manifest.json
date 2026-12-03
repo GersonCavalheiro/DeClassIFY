@@ -1,11 +1,26 @@
 {
   "manifest_version": 3,
   "name": "DeClassIFY",
-  "version": "2.0",
-  "permissions": [
-    "activeTab",
-    "scripting"
+  "version": "2.2",
+  "host_permissions": [
+    "<all_urls>",
+    "file:///*"
   ],
+  "permissions": [
+    "webRequest",
+    "storage",
+    "identity",
+    "tabs"
+  ],
+  "action": {
+    "default_popup": "extension-popup.html",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "128": "images/icon-128.png"
+    }
+  },
   "icons": {
     "16": "images/icon-16.png",
     "32": "images/icon-32.png",
@@ -18,14 +33,25 @@
         "<all_urls>"
       ],
       "js": [
-        "libs/pdf.min.js", "libs/pdf-worker.min.js","build/bundle.js"
+        "build/main.js"
       ],
       "css": ["build/bundle.css"]
     }
   ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
   "web_accessible_resources": [
     {
-      "resources": ["images/owl-big.png"],
+      "resources": ["images/QueroQuero-Fundo.png"],
+      "matches": ["<all_urls>"]
+    },
+    {
+      "resources": ["build/pdfjs/build/*.mjs", "build/pdfjs/cmaps/*", "build/pdfjs/standard_fonts/*", "build/pdfjs/iccs/*", "build/pdfjs/wasm/*"],
       "matches": ["<all_urls>"]
     }
   ]

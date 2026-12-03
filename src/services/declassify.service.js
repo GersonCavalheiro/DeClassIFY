@@ -1,15 +1,68 @@
 import newRules from '../rules/rules.json'
 
-function getMaxLoc(obj) {
+function normalizeText(text) {
+    return text
+        .replace(/\u00ad[ \t]*\r?\n[ \t]*/g, "")
+        .replaceAll("\u00ad", "")
+        .normalize("NFKD")
+        .toLowerCase()
+        .replace(/\p{M}/gu, "")
+        .replace(/[^\p{L}\p{N}]+/gu, " ")
+        .trim();
+}
+
+const validationStrategy = "Validation Strategy";
+const validationRules = new Map(
+    Object.entries(newRules[validationStrategy]).flatMap(([label, rules]) =>
+        rules.map((rule) => [normalizeText(rule), label])
+    )
+);
+// Prefer the longer expression when two matches start at the same word.
+const validationAlternatives = [...validationRules.keys()].sort((a, b) => b.length - a.length).join("|");
+const validationPattern = new RegExp(`(?<!\\S)(?:${validationAlternatives})(?!\\S)`, "gu");
+
+const compiledRules = Object.entries(newRules)
+    .filter(([dimension]) => dimension !== validationStrategy)
+    .map(([dimension, classes]) => [
+        dimension,
+        Object.entries(classes).map(([label, rules]) => {
+            const uniqueRules = new Set(rules.map(normalizeText).filter(Boolean));
+            const patterns = Array.from(uniqueRules, (rule) => new RegExp(`(?<!\\S)${rule}(?!\\S)`, "gu"));
+            return [label, patterns];
+        }),
+    ]);
+
+function touchesPreviousItem(previous, current) {
+    // PDF.js may split a word when the font changes without advancing past the word.
+    if (previous.dir !== "ltr" || current.dir !== "ltr" ||
+        !previous.transform || !current.transform ||
+        previous.transform[1] !== 0 || current.transform[1] !== 0) {
+        return false;
+    }
+
+    const previousX = previous.transform[4];
+    const currentX = current.transform[4];
+    const fontHeight = Math.min(previous.height, current.height);
+    const tolerance = fontHeight * 0.12;
+    return currentX > previousX &&
+        Math.abs(current.transform[5] - previous.transform[5]) <= tolerance &&
+        Math.abs(currentX - previousX - previous.width) <= tolerance;
+}
+
+function getMaxLoc(obj, abstainOnTie) {
     let keyWithMaxValue = null;
     let maxValue = 0;
+    let tied = false;
     for (const [key, value] of Object.entries(obj)) {
         if (value > maxValue) {
             keyWithMaxValue = key;
             maxValue = value;
+            tied = false;
+        } else if (value === maxValue) {
+            tied = true;
         }
     }
-    if (maxValue === 0) {
+    if (maxValue === 0 || (abstainOnTie && tied)) {
         return "None";
     }
     // Capitaliza a primeira letra de keyWithMaxValue
@@ -23,67 +76,56 @@ class DeclassifyService {
     constructor() {
     }
 
-    async classify(url) {
-        const pdf = await pdfjsLib.getDocument(url).promise;
-        const title = await this.getDocumentTitle(url, pdf)
-        const classificationsOccurances = await this.countClassificationsOccurances(pdf);
-        const results = this.generateResults(classificationsOccurances);
-        return {
-            title, results, classificationsOccurances
-        };
+    async loadPdf(document, { render = false } = {}) {
+        const assetUrl = chrome.runtime.getURL("build/pdfjs/");
+        const { getDocument, GlobalWorkerOptions } = await import(`${assetUrl}build/pdf.min.mjs`);
+        GlobalWorkerOptions.workerSrc = `${assetUrl}build/pdf.worker.min.mjs`;
+        return getDocument({
+            data: document.bytes.slice(),
+            cMapUrl: `${assetUrl}cmaps/`,
+            iccUrl: `${assetUrl}iccs/`,
+            standardFontDataUrl: `${assetUrl}standard_fonts/`,
+            wasmUrl: `${assetUrl}wasm/`,
+            disableWorkerRendering: !render,
+        });
     }
 
-    async getDocumentTitle (url, pdf){
+    async classify(document, pdf, signal) {
         const metadata = await pdf.getMetadata();
-        const fileName = url.split('/').pop();
-        return metadata.info.Title || fileName
+        const title = metadata.info.Title || document.filename;
+        const classificationsOccurances = await this.countClassificationsOccurances(pdf, signal);
+        const results = this.generateResults(classificationsOccurances);
+        return { title, results, classificationsOccurances };
     }
 
-    countClassificationOccurrances(classification, text) { // Categoria 1
-        const occurrences = {[classification]: {}};
-        for (const [key, rules] of Object.entries(newRules[classification])) {
-            occurrences[classification][key] = this.countOccurrences(text, rules);
-        }
-        return occurrences;
-    }
+    async countClassificationsOccurances(pdf, signal) {
+        const classifications = Object.fromEntries(Object.entries(newRules).map(([dimension, classes]) => [
+            dimension,
+            Object.fromEntries(Object.keys(classes).map((label) => [label, 0])),
+        ]));
 
-    async countClassificationsOccurances(pdf) {
-        const classifications = {}
-        for (const classification in newRules) {
-            classifications[classification] = {}
-            for (const key in newRules[classification]) {
-                classifications[classification][key] = 0
-            }
-        }
-        for (let i = 1; i <= pdf.numPages; i++) {
-            const page = await pdf.getPage(i);
+        for (let number = 1; number <= pdf.numPages; number++) {
+            signal?.throwIfAborted();
+            const page = await pdf.getPage(number);
             const text = await this.getPageText(page);
-            for (const classification of Object.keys(newRules)) {
-                const occurrences = this.countClassificationOccurrances(classification, text);
-                for (const key in classifications[classification]) {
-                    classifications[classification][key] += occurrences[classification][key];
+            for (const phrase of text.match(validationPattern) ?? []) {
+                classifications[validationStrategy][validationRules.get(phrase)]++;
+            }
+            for (const [dimension, classes] of compiledRules) {
+                for (const [label, patterns] of classes) {
+                    for (const pattern of patterns) {
+                        classifications[dimension][label] += text.match(pattern)?.length ?? 0;
+                    }
                 }
             }
         }
-        return classifications
-    }
-
-    countOccurrences(text, array) {
-        return array.reduce((acc, subString) => {
-            const regex = new RegExp(subString, "gi");
-            const matches = text.match(regex);
-
-            if (matches) {
-                return acc + matches.length
-            }
-            return acc
-        }, 0);
+        return classifications;
     }
 
     generateResults(classificationsOccurances) {
         const results = {};
         for (const classification in classificationsOccurances) {
-            results[classification] = getMaxLoc(classificationsOccurances[classification]);
+            results[classification] = getMaxLoc(classificationsOccurances[classification], classification === validationStrategy);
         }
         return results;
     }
@@ -94,23 +136,23 @@ class DeclassifyService {
     }
 
     extractNormalizedText(pageTextContent) {
-        const text = this.extractText(pageTextContent);
-        return this.normalizeText(text);
+        const parts = [];
+        let previous;
+        for (const item of pageTextContent.items) {
+            if (typeof item.str !== "string") continue;
+
+            if (previous && !previous.hasEOL && item.str &&
+                !/\s$/.test(previous.str) && !/^\s/.test(item.str) &&
+                !touchesPreviousItem(previous, item)) {
+                parts.push(" ");
+            }
+            parts.push(item.str);
+            if (item.hasEOL) parts.push("\n");
+            if (item.str || item.hasEOL) previous = item;
+        }
+        return normalizeText(parts.join(""));
     }
 
-    extractText(pageTextContent) {
-        return pageTextContent.items.reduce((acc, item) => {
-            return acc + item.str;
-        }, "");
-    }
-
-    normalizeText(text) {
-        text = text.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-        text = text.toLowerCase();
-        text = text.replace(/[^a-z\n\t\-]+/g, " ");
-        text = text.replace(/[" ]+/g, " ");
-        return text;
-    }
 }
 
 
