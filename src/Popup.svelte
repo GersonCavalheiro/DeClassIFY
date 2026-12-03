@@ -322,12 +322,20 @@
       }
 
       #modal-button-img {
+          display: block;
+          width: 100%;
           height: 100%;
+          object-fit: cover;
+          object-position: center;
       }
 
       #modal-button {
+          display: grid;
+          place-items: center;
           width: 64px;
           height: 64px;
+          padding: 0;
+          border: 0;
           border-radius: 100%;
           cursor: pointer;
           box-shadow: rgba(0, 0, 0, 0.25) 5px 10px 15px 5px;
@@ -338,11 +346,6 @@
       #modal-button:hover {
           background-color: rgb(33, 36, 38);
           transition: background-color 0.3s;
-      }
-
-      #modal-button > p {
-          margin: 0;
-          padding: 0;
       }
 
       #modal {
