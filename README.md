@@ -63,6 +63,12 @@ A referência é a taxonomia de Osorio (2024, PPGC/UFPel), resumida no artigo do
 
 O protótipo aplicava a mesma lista de expressões a todos esses rótulos. As regras atuais são heurísticas do DeClassIFY-Zotero, com expressões específicas em inglês e português. A extensão sugere a classe de maior pontuação quando a liderança é exclusiva e positiva. Empates na maior pontuação e ausência de evidência retornam `None`.
 
+#### Protótipo de classificação por vizinho mais próximo
+
+A extensão usa a pontuação por ocorrências enquanto aguarda a avaliação com artigos rotulados. Depois da avaliação, o 1-NN será o padrão. Para experimentar o 1-NN, instancie `DeclassifyService` com `{ knnReferences }`. Cada referência contém `counts` (as contagens produzidas por `countClassificationsOccurances` para um PDF rotulado) e `labels` (os rótulos revisados por dimensão, usando os nomes das classes da extensão).
+
+O protótipo converte as contagens em presença ou ausência de evidência por classe e aplica a distância L1 por dimensão, sem raio máximo. Retorna `None` quando falta evidência no PDF, quando faltam referências elegíveis ou quando as referências mais próximas discordam. Use a mesma versão das regras e da taxonomia para extrair as referências e os artigos de avaliação. O repositório inclui exemplos sintéticos para verificar o algoritmo. Para avaliar o desempenho, use artigos rotulados distintos das referências e compare as previsões com as do classificador por ocorrências.
+
 ### Tecnologias Utilizadas
 
 A solução foi construída utilizando um conjunto de tecnologias modernas para desenvolvimento web e de extensões:

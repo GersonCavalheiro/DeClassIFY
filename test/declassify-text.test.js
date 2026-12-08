@@ -92,3 +92,41 @@ test("returns None for weak evidence and ties, and selects a unique leader", asy
         assert.equal(classifier.generateResults(counts)["Validation Strategy"], expected);
     }
 });
+
+function environmentReference(counts, label) {
+    return { counts: { Environment: counts }, labels: { Environment: label } };
+}
+
+test("classifies a PDF by the nearest reference using binary L1 distance", async () => {
+    const knn = new DeclassifyService({ knnReferences: [
+        environmentReference({ Real: 1, "In Vivo": 1 }, "In Vivo"),
+        environmentReference({ Real: 1 }, "Real"),
+    ] });
+    const pdf = pdfWithText([{ str: "Real life. Real life." }]);
+    pdf.getMetadata = async () => ({ info: {} });
+
+    // Query [1, 0] has distance 1 to [1, 1] and 0 to [1, 0].
+    const { results, classificationsOccurances } = await knn.classify({ filename: "article.pdf" }, pdf);
+    assert.equal(classificationsOccurances.Environment.Real, 2);
+    assert.equal(results.Environment, "Real");
+    assert.equal(results["Validation Strategy"], "None");
+});
+
+test("abstains for conflicting nearest labels or missing evidence", () => {
+    const real = environmentReference({ Real: 1 }, "Real");
+    const inVivo = environmentReference({ "In Vivo": 1 }, "In Vivo");
+    const knn = new DeclassifyService({ knnReferences: [real, inVivo] });
+
+    // Query [1, 1] has distance 1 to both [1, 0] and [0, 1].
+    assert.equal(knn.generateResults({ Environment: { Real: 1, "In Vivo": 1 } }).Environment, "None");
+    assert.equal(knn.generateResults({ Environment: { Real: 0, "In Vivo": 0 } }).Environment, "None");
+
+    const agreement = new DeclassifyService({ knnReferences: [
+        real,
+        environmentReference({ "In Vivo": 1 }, "Real"),
+    ] });
+    assert.equal(agreement.generateResults({ Environment: { Real: 1, "In Vivo": 1 } }).Environment, "Real");
+
+    const empty = new DeclassifyService({ knnReferences: [] });
+    assert.equal(empty.generateResults({ Environment: { Real: 1 } }).Environment, "None");
+});

@@ -73,7 +73,8 @@ function getMaxLoc(obj, abstainOnTie) {
 }
 
 class DeclassifyService {
-    constructor() {
+    constructor({ knnReferences } = {}) {
+        this.knnReferences = knnReferences;
     }
 
     async loadPdf(document, { render = false } = {}) {
@@ -123,11 +124,44 @@ class DeclassifyService {
     }
 
     generateResults(classificationsOccurances) {
+        if (this.knnReferences !== undefined) {
+            return Object.fromEntries(Object.entries(classificationsOccurances).map(
+                ([dimension, counts]) => [dimension, this.findNearestLabel(dimension, counts)]
+            ));
+        }
         const results = {};
         for (const classification in classificationsOccurances) {
             results[classification] = getMaxLoc(classificationsOccurances[classification], classification === validationStrategy);
         }
         return results;
+    }
+
+    findNearestLabel(dimension, counts) {
+        const features = Object.entries(counts).map(([label, count]) => [label, count > 0]);
+        if (!features.some(([, present]) => present)) return "None";
+
+        let nearestDistance = Infinity;
+        const nearestLabels = new Set();
+        for (const reference of this.knnReferences) {
+            const label = reference.labels[dimension];
+            const referenceCounts = reference.counts[dimension];
+            if (!label || label === "None" || !referenceCounts) continue;
+
+            let distance = 0;
+            let hasEvidence = false;
+            for (const [feature, present] of features) {
+                const referencePresent = referenceCounts[feature] > 0;
+                hasEvidence ||= referencePresent;
+                distance += Number(present !== referencePresent);
+            }
+            if (!hasEvidence || distance > nearestDistance) continue;
+            if (distance < nearestDistance) {
+                nearestDistance = distance;
+                nearestLabels.clear();
+            }
+            nearestLabels.add(label);
+        }
+        return nearestLabels.size === 1 ? nearestLabels.values().next().value : "None";
     }
 
     async getPageText(page) {
