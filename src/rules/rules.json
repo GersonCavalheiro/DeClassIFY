@@ -1,11 +1,11 @@
 {
-  "environment": {
-    "inVitro": [
+  "Environment": {
+    "In Vitro": [
       "from in vitro to",
       "the in vitro benchmarks",
       "example in vitro"
     ],
-    "inVivo": [
+    "In Vivo": [
       "evolução das tecnologias",
       "in vivo spam",
       "in vivo process",
@@ -20,7 +20,7 @@
       "and in vivo coding",
       "analyzed in vivo using"
     ],
-    "real": [
+    "Real": [
       "better real worlds",
       "fully real environments",
       "test/tracks real roads",
@@ -69,7 +69,6 @@
       "putting real information",
       "real bugs",
       "real ads",
-      "real life",
       "on real cluster",
       "real experience",
       "real sample",
@@ -82,7 +81,6 @@
       "real time",
       "real work",
       "real hardware",
-      "real time",
       "real application",
       "real system",
       "the real systemgained",
@@ -90,7 +88,6 @@
       "using real photos",
       "real population",
       "real dataset",
-      "real world",
       "real estate",
       "through real problems",
       "real quantum",
@@ -205,7 +202,6 @@
       "formula real trees",
       "real applicamodel",
       "real programs",
-      "real applications",
       "real java",
       "forming real tasks",
       "real wide-area",
@@ -216,7 +212,7 @@
       "real photographs",
       "these real results"
     ],
-    "realWorld": [
+    "Real World": [
       "for real world diagnosis",
       "real world applications",
       "are real world sensing",
@@ -326,7 +322,6 @@
       "real-world project-based",
       "across real-world use",
       "real-world environments",
-      "real-world applications",
       "disparate real-world outcomes",
       "since real-world programming",
       "real-world evidence",
@@ -380,7 +375,6 @@
       "real-world model",
       "modeling real-world scenarios",
       "depict real-world instance",
-      "real-world traces",
       "real-world workloads",
       "fool real-world machine",
       "large-scale real-world dataset",
@@ -405,7 +399,7 @@
       "on real-world case",
       "real-world artifacts"
     ],
-    "simulated": [
+    "Simulated": [
       "simulated wet",
       "simulated deformable",
       "system simulated eyepiece",
@@ -573,8 +567,8 @@
       "one simulated dataset"
     ]
   },
-  "proof": {
-    "abduction": [
+  "Proof": {
+    "Abduction": [
       "shoulder abduction loading",
       "use abduction",
       "using abduction gram",
@@ -590,7 +584,7 @@
       "constraint abduction procedure",
       "your abduction"
     ],
-    "deduction": [
+    "Deduction": [
       "their deduction rule",
       "the deduction of",
       "such deduction",
@@ -605,7 +599,7 @@
       "deduction strategy",
       "accuracy deduction on"
     ],
-    "induction": [
+    "Induction": [
       "abstracting induction by",
       "induction variable",
       "noncanonical induction variables",
@@ -658,8 +652,8 @@
       "because induction"
     ]
   },
-  "nature": {
-    "applied": [
+  "Nature": {
+    "Applied": [
       "applied",
       "can be applied to the field",
       "being applied to",
@@ -717,7 +711,6 @@
       "evaluation applied measurement",
       "changed applied iteration",
       "research applied research",
-      "applied computing",
       "agents applied artificial",
       "applied computational",
       "fluids applied mathematical",
@@ -781,7 +774,7 @@
       "just applied individually",
       "domains applied cal"
     ],
-    "pure": [
+    "Pure": [
       "pure",
       "in pure computer",
       "considered pure exploration",
@@ -845,7 +838,6 @@
       "pure image-based",
       "pure methods",
       "weakly pure expressions",
-      "pure methods",
       "recursive pure",
       "pure method",
       "pure methodm",
@@ -859,8 +851,8 @@
       "pure strategy"
     ]
   },
-  "dataNature": {
-    "crossSectional": [
+  "Data Nature": {
+    "Cross Sectional": [
       "with cross-sectional regression",
       "time cross-sectional longitud",
       "fixed cross-sectional area",
@@ -880,7 +872,7 @@
       "often cross-sectional in",
       "be cross-sectional than"
     ],
-    "crossSection": [
+    "Cross Section": [
       "cross-section deformation",
       "cross-section dimensions",
       "the cross-section varies",
@@ -892,7 +884,7 @@
       "planar cross-section",
       "sensor cross-section skin"
     ],
-    "longitudinal": [
+    "Longitudinal": [
       "longitudinal tracking",
       "longitudinal observation",
       "a longitudinal studyphd",
@@ -910,11 +902,9 @@
       "longitudinal experiments",
       "small-scale longitudinal deployment",
       "longitudinal characteristics ",
-      "longitudinal analysis",
       "longitudinal studies",
       "longitudinal study",
       "longitudinal nature",
-      "longitudinal study",
       "longitudinal data",
       "longitudinal behavioral",
       "longitudinal real-world",
@@ -925,7 +915,6 @@
       "additional longitudinal research",
       "adaptive longitudinal driving",
       "longitudinal correlations",
-      "longitudinal data",
       "longitudinal evaluation",
       "longitudinal case study",
       "longitudinal prediction",
@@ -933,19 +922,17 @@
       "longitudinal field studies",
       "longitudinal cases",
       "longitudinal interactions",
-      "longitudinal studies",
       "longitudinal measurement",
       "evaluating longitudinal projects",
       "qualitative longitudinal research",
       "longitudinal datasets",
       "experienced longitudinal cumulative"
     ],
-    "qualitative": [
+    "Qualitative": [
       "good qualitative fitting",
       "qualitative evaluation",
       "qualitative analysis",
       "qualitative distinction",
-      "qualitative analysis",
       "qualitative sketch",
       "qualitative experience",
       "any qualitative difference",
@@ -982,8 +969,6 @@
       "similar qualitative",
       "qualitative data",
       "qualitative studies",
-      "qualitative analysis",
-      "qualitative methods",
       "qualitative interviewing",
       "for qualitative inquiry",
       "additional qualitative indicators",
@@ -1044,7 +1029,6 @@
       "induced qualitative changes",
       "offer qualitative explanations",
       "out qualitative thematic",
-      "qualitative interviews",
       "about qualitative diferences",
       "surveying qualitative examples",
       "qualitative communication",
@@ -1055,7 +1039,6 @@
       "first qualitative and",
       "on qualitative results",
       "detailed qualitative validation",
-      "qualitative evaluation",
       "thematic qualitative analyses",
       "conditions qualitative interview",
       "qualitative focus",
@@ -1076,8 +1059,6 @@
       "different qualitative aspects",
       "synthesize qualitative crisis",
       "previous qualitative studies",
-      "qualitative interviewing",
-      "qualitative data",
       "in-depth qualitative is",
       "analysis qualitative information",
       "qualitative inductive",
@@ -1089,7 +1070,6 @@
       "qualitative case-by-case",
       "in qualitative type",
       "find qualitative evidence",
-      "qualitative findings",
       "positive qualitative outcomes",
       "important qualitative",
       "s qualitative termination",
@@ -1123,7 +1103,7 @@
       "becoming qualitative researchers",
       "qualitative survey"
     ],
-    "quantitative": [
+    "Quantitative": [
       "shows quantitative difference",
       "quantitative measurements",
       "generate quantitative",
@@ -1143,7 +1123,6 @@
       "quantitative analyses",
       "methods quantitative software/tool",
       "quantitative verification",
-      "quantitative assessment",
       "quantitative assessment",
       "preliminary quantitative",
       "quantitative questionnaires ",
@@ -1227,7 +1206,6 @@
       "quantitative queries",
       "express quantitative distance",
       "quantitative surveys",
-      "quantitative reasoning",
       "gradient quantitative quantization",
       "quantitative error",
       "quantitative importances",
@@ -1252,9 +1230,6 @@
       "maximizing quantitative traits",
       "quantitative demographic",
       "quantitative approaches",
-      "quantitative results",
-      "quantitative comparison",
-      "quantitative criteria",
       "such quantitative measures",
       "quantitative characteristics ",
       "quantitative approach",
@@ -1273,10 +1248,7 @@
       "coding quantitative",
       "quantitative findings",
       "quantitative data",
-      "quantitative analysis",
       "quantitative and",
-      "quantitative analysis",
-      "quantitative results",
       "combined quantitative sketch",
       "quantitative network-based",
       "usually quantitative optimizing",
@@ -1285,32 +1257,28 @@
       "quantitative formulation",
       "quantitative measure",
       "quantitative studies",
-      "quantitative comparisons",
       "quantitative judgment",
       "quantitative judgement",
       "these quantitative insights",
       "a quantitative survey",
       "both quantitative",
       "conducting quantitative",
-      "quantitative work",
       "presented quantitative evidence",
-      "quantitative evaluation",
       "quantitative research",
-      "quantitative methods",
       "combining quantitative data",
       "this quantitative finding",
       "scale quantitative study"
     ]
   },
-  "methodological": {
-    "controlModel": [
+  "Methodological": {
+    "Control Model": [
       "optimal control model",
       "control model complexity",
       "control model targeting",
       "the control model of",
       "access control model that"
     ],
-    "historical": [
+    "Historical": [
       "reveal historical genealogies",
       "all historical threads",
       "historical relationship",
@@ -1498,7 +1466,7 @@
       "questionable historical patterns",
       "its historical narratives"
     ],
-    "historic": [
+    "Historic": [
       "historic views",
       "historic data",
       "adapting historic perspectives",
@@ -1509,7 +1477,7 @@
       "like historic weather",
       "their historic relationship"
     ],
-    "modeling": [
+    "Modeling": [
       "limited modeling expertise",
       "incurring modeling errors",
       "goal-oriented modeling concept",
@@ -1631,7 +1599,6 @@
       "modeling effects",
       "ml modeling projects",
       "to modeling their",
-      "modeling performance",
       "modeling performance",
       "modeling collaboration",
       "modeling tabular",
@@ -1850,7 +1817,7 @@
       "any modeling assumptions",
       "connect modeling choices"
     ],
-    "observational": [
+    "Observational": [
       "purely observational measures",
       "observational interaction",
       "observational robustness",
@@ -1865,9 +1832,6 @@
       "observational paradigm",
       "observational equivalence",
       "presents observational",
-      "observational equivalence",
-      "observational robustness",
-      "observational equivalence",
       "observational error",
       "these observational biases",
       "single-feature observational streams",
@@ -1877,12 +1841,9 @@
       "observational equalities",
       "were observational rather",
       "observational interventional studies",
-      "observational studies",
       "longer observational period",
       "observational learning",
       "observational methods",
-      "observational methods",
-      "observational studies",
       "observational study",
       "researcher observational notes",
       "analyzing observational data",
@@ -1895,22 +1856,21 @@
       "observational nature",
       "large-scale observational test",
       "an observational studywith",
-      "observational study",
       "our observational approach",
       "whose observational focus",
       "using observational data",
       "formative observational"
     ],
-    "processAnalysis": [
+    "Process Analysis": [
       "production process analysis for",
       "subsequent process analysis",
       "interaction process analysis",
       "gaussian process analysis algorithm"
     ],
-    "processual": [
+    "Processual": [
       "the processual nature"
     ],
-    "prototype": [
+    "Prototype": [
       "writer prototype",
       "hardware prototype consisted",
       "prototype from",
@@ -2040,7 +2000,6 @@
       "prototype battery-free",
       "can prototype emg-based",
       "low-fdelity prototype based",
-      "prototype device",
       "guitar prototype aims",
       "in situ prototype evaluation",
       "extensible prototype implementatio",
@@ -2061,7 +2020,7 @@
       "built-in prototype inheritance",
       "sharing prototype cannot"
     ],
-    "simulation": [
+    "Simulation": [
       "experimental simulation took",
       "phenomenology simulation descriptive/e",
       "operational simulation argument",
@@ -2364,7 +2323,6 @@
       "instrumented simulation",
       "simulation environment",
       "repeating simulation starts",
-      "simulation environment",
       "plant simulation model",
       "this simulation suggests",
       "body simulation most",
@@ -2391,7 +2349,6 @@
       "simulation was",
       "shape simulation changes",
       "simulation framework",
-      "simulation parameters",
       "simulation mode",
       "fast simulation systems",
       "simulation experiments",
@@ -2410,8 +2367,8 @@
       "event simulation"
     ]
   },
-  "method": {
-    "analytical": [
+  "Method": {
+    "Analytical": [
       "recommended analytical approach",
       "an analytical lens",
       "descriptive analytical",
@@ -2434,13 +2391,11 @@
       "have analytical value",
       "analytical design",
       "analytical concepts",
-      "analytical concepts",
       "relevant analytical themes",
       "analytical performance",
       "analytical expertise",
       "phrase analytical meditation",
       "strong analytical thinking",
-      "analytical model",
       "another analytical method",
       "all analytical results",
       "shines analytical light",
@@ -2527,7 +2482,7 @@
       "powerful analytical tool",
       "data-driven analytical system"
     ],
-    "causal": [
+    "Causal": [
       "dynamic causal monitoring",
       "from causal tracing",
       "uses causal metadata",
@@ -2588,7 +2543,6 @@
       "causal hybrid",
       "causal embeddings",
       "finds causal performance",
-      "causal relationships",
       "ordering causal trees",
       "causal effect",
       "monotonic causal ordering",
@@ -2641,12 +2595,9 @@
       "tradiestimating causal effects",
       "identify causal relationships",
       "mining causal topics",
-      "causal hypothesis",
       "causal inference",
       "employ causal methods",
       "causal discovery",
-      "causal inference",
-      "causal attributions",
       "for causal relations",
       "change causal attribution",
       "causal inferences",
@@ -2664,7 +2615,6 @@
       "offers causal experiment",
       "especially causal powers",
       "nonspecific causal expansion",
-      "causal explanations",
       "causal movement",
       "our causal hypotheses",
       "rigorous causal analyses",
@@ -2690,7 +2640,7 @@
       "counterfactual causal thinking",
       "causal efects"
     ],
-    "causeAndEffect": [
+    "Cause And Effect": [
       "useful cause-and-effect relationships",
       "not cause-and-effect relationship",
       "cause-and-effect relationships",
@@ -2698,10 +2648,9 @@
       "understood cause-and-effect with",
       "understand cause-and-effect",
       "of cause-and-effect to",
-      "individual cause-and-effect relationships",
-      "cause-and-effect relationships"
+      "individual cause-and-effect relationships"
     ],
-    "concept": [
+    "Concept": [
       "study concept implementatio",
       "window concept thataddstheco",
       "novel concept named",
@@ -2773,7 +2722,6 @@
       "telepresence concept across",
       "strikes concept has",
       "concept clarification",
-      "concept clarification",
       "draw concept maps",
       "facilitating concept evolution",
       "this concept as",
@@ -2806,7 +2754,7 @@
       "strong concept may",
       "eractive concept"
     ],
-    "conceptual": [
+    "Conceptual": [
       "conceptual understanding",
       "other conceptual framings",
       "re-negotiate conceptual relationships",
@@ -2815,7 +2763,6 @@
       "existing conceptual or",
       "systems conceptual foundations",
       "similar conceptual metaphorical",
-      "conceptual understanding",
       "conceptual framing",
       "interconnected conceptual representations ",
       "consistent conceptual framing",
@@ -2884,7 +2831,6 @@
       "incremental conceptual clustering",
       "each conceptual cluster",
       "different conceptual rs",
-      "conceptual models",
       "through conceptual sketching",
       "broader conceptual grasp",
       "networks conceptual clarification",
@@ -2929,7 +2875,6 @@
       "stable conceptual categories",
       "one conceptual paper",
       "conceptual modeling",
-      "conceptual combination",
       "relevant conceptual background",
       "speciic conceptual description",
       "satisfactory conceptual map",
@@ -2955,7 +2900,7 @@
       "some conceptual perspectives",
       "additional conceptual register"
     ],
-    "constructive": [
+    "Constructive": [
       "constructive behavior",
       "contextual constructive approach",
       "prove constructive lower",
@@ -2983,7 +2928,7 @@
       "constructive debate",
       "provide constructive opportunities"
     ],
-    "descriptive": [
+    "Descriptive": [
       "descriptive models",
       "descriptive analytics",
       "slow-paced descriptive story",
@@ -2994,7 +2939,6 @@
       "first descriptive empirical",
       "improved descriptive understanding",
       "conflicting descriptive norm",
-      "descriptive models",
       "persuasive descriptive methodologica",
       "in descriptive studies",
       "descriptive results",
@@ -3023,8 +2967,6 @@
       "these descriptive codes",
       "descriptive statistics",
       "as descriptive knowledge",
-      "descriptive statistics",
-      "descriptive statistics",
       "ative descriptive study",
       "a descriptive framework",
       "descriptive indicators",
@@ -3038,14 +2980,14 @@
       "providing descriptive overviews",
       "obtain descriptive information"
     ],
-    "empiric": [
+    "Empiric": [
       "how empiric could",
       "of empiric over",
       "the empiric calculation",
       "primitive empiric that",
       "empiric parameters"
     ],
-    "engineering": [
+    "Engineering": [
       "engineering practice",
       "binary engineering challenge",
       "our engineering toolkits",
@@ -3154,14 +3096,13 @@
       "engineering evaluation",
       "line engineering context",
       "performance engineering",
-      "engineering approach",
       "engineering standards",
       "engineering systems",
       "server engineering",
       "provided engineering mobile",
       "based engineering provide"
     ],
-    "evaluation": [
+    "Evaluation": [
       "evaluation resumes",
       "package evaluation objective",
       "an evaluation derivation",
@@ -3179,7 +3120,6 @@
       "bidirectional evaluation",
       "evaluation followed",
       "evaluation partially",
-      "evaluation resumes",
       "evaluation semantics",
       "aborting evaluation",
       "ctional evaluation",
@@ -3211,8 +3151,6 @@
       "evaluation data",
       "evaluation information",
       "evaluation metrics",
-      "evaluation metrics",
-      "evaluation measures",
       "evaluation measures",
       "evaluation methods",
       "tool evaluation",
@@ -3225,14 +3163,12 @@
       "evaluation process",
       "evaluation results",
       "evaluation experiments",
-      "evaluation experiments",
       "evaluation consists",
       "performance evaluation",
       "evaluation questions",
       "evaluation showed",
       "evaluation derivations",
       "evaluation code",
-      "evaluation methods",
       "evaluation theory",
       "evaluation time",
       "evaluation methodology",
@@ -3244,13 +3180,11 @@
       "our evaluation",
       "evaluation framework",
       "statistical evaluation",
-      "evaluation questions",
       "this evaluation supports",
       "evaluation platforms",
       "evaluation we evaluate",
       "evaluation study",
       "quantitative evaluation",
-      "evaluation strategy",
       "evaluation presented",
       "evaluation we",
       "evaluation steps",
@@ -3280,7 +3214,6 @@
       "evaluation routine",
       "latter evaluation raises",
       "evaluation next",
-      "evaluation criteria",
       "evaluation targets",
       "evaluation studies",
       "evaluation frameworks",
@@ -3291,14 +3224,11 @@
       "evaluation our",
       "evaluation benchmarks",
       "evaluation curves",
-      "evaluation methods",
       "set evaluation gave",
       "evaluation procedures",
-      "evaluation techniques",
       "role evaluation",
       "evaluation based",
       "evaluation processes",
-      "evaluation tool",
       "positive evaluation",
       "favorable evaluation",
       "evaluation produces",
@@ -3352,7 +3282,6 @@
       "multipoint evaluation given",
       "ative evaluation against",
       "evaluation session",
-      "evaluation time",
       "system evaluation",
       "methods evaluation",
       "improved evaluation capabilities",
@@ -3389,7 +3318,6 @@
       "cross-dataset evaluation",
       "without evaluation context",
       "further evaluation",
-      "evaluation contexts",
       "research evaluation",
       "components evaluation studyprovided",
       "contextcase evaluation experience",
@@ -3417,22 +3345,17 @@
       "artifact evaluation",
       "evaluation remain",
       "potential evaluation biases",
-      "evaluation time",
       "evaluation question",
       "solution evaluation",
       "iterative evaluation",
       "heuristic evaluation",
-      "evaluation protocol",
       "evaluation protocols",
       "usability evaluation",
       "comparative evaluation",
       "accessibility evaluation",
-      "evaluation study",
       "in-depth evaluation",
       "evaluation survey",
-      "evaluation survey",
       "evaluation methric",
-      "evaluation protocol",
       "algorithmic evaluation",
       "empirical evaluation",
       "synthesize evaluation guidelines",
@@ -3447,7 +3370,6 @@
       "exploratory evaluation",
       "three evaluation models",
       "extensive evaluation",
-      "evaluation metric",
       "method evaluation",
       "isolation evaluation on",
       "backward evaluation relations",
@@ -3470,18 +3392,14 @@
       "effectiveness evaluation",
       "preceding evaluation",
       "present evaluation are",
-      "evaluation workflow",
-      "evaluation model",
       "evaluation environments",
       "evaluation strategies",
       "design evaluation",
-      "evaluation system",
       "empiricial evaluation",
       "open-source evaluation",
       "evaluation machine",
       "efficacy evaluation stages",
       "evaluation algorithms",
-      "evaluation research",
       "hardware evaluation exposed",
       "constraints evaluation metrics",
       "experience evaluation",
@@ -3511,7 +3429,6 @@
       "correctness evaluation",
       "compile-time evaluation",
       "evaluation platform",
-      "evaluation data",
       "restarting evaluation",
       "evaluation aspects",
       "evaluation mechanisms",
@@ -3519,7 +3436,6 @@
       "cache evaluation",
       "evaluation infrastructur",
       "evaluation infrastructure",
-      "evaluation settings",
       "evaluation details",
       "resume evaluation from",
       "perceptual evaluation",
@@ -3555,7 +3471,6 @@
       "t-test evaluation suggested",
       "evaluation summary",
       "offline evaluation scenario",
-      "evaluation protocols",
       "multimedia evaluation",
       "target evaluation",
       "evaluation standards",
@@ -3568,12 +3483,10 @@
       "error evaluation rule",
       "interpersonal evaluation",
       "clinical evaluation",
-      "evaluation benchmarks",
       "high evaluation fidelity",
       "evaluation laboratory",
       "advanced evaluation update",
       "basic evaluation update",
-      "evaluation metrics",
       "practical evaluation",
       "evaluation component",
       "evaluation performance",
@@ -3581,9 +3494,7 @@
       "evaluation scripts",
       "formula evaluation depends",
       "explicit evaluation order",
-      "evaluation module",
       "evaluation considerations",
-      "evaluation purposes",
       "end evaluation",
       "evaluation considering",
       "evaluation materials",
@@ -3592,7 +3503,6 @@
       "multi-stage evaluation",
       "multi-level evaluation",
       "experiment evaluation",
-      "evaluation theory",
       "cognitive evaluation",
       "records evaluation result",
       "evaluation activities",
@@ -3604,7 +3514,6 @@
       "polynomial evaluation",
       "consistency evaluation",
       "numerical evaluation",
-      "evaluation process",
       "evaluation experiment",
       "overhead evaluation prediction",
       "reproduction evaluation",
@@ -3614,7 +3523,6 @@
       "circuit evaluation",
       "symbolic evaluation explores",
       "longitudinal evaluation",
-      "evaluation instruments",
       "scale evaluation",
       "homomorphic evaluation grows",
       "quality evaluation",
@@ -3622,7 +3530,7 @@
       "trees evaluation",
       "each evaluation"
     ],
-    "evaluative": [
+    "Evaluative": [
       "their evaluative measures",
       "purely evaluative",
       "this evaluative criterion",
@@ -3643,7 +3551,7 @@
       "real-time evaluative feedback",
       "complex evaluative sensemaking"
     ],
-    "experimental": [
+    "Experimental": [
       "shared experimental platform",
       "experimental phrases",
       "represent experimental condition",
@@ -3663,7 +3571,6 @@
       "experimental environment",
       "maintaining experimental validity",
       "experimental measures",
-      "experimental dimensions",
       "experimental dimensions",
       "detailed experimental",
       "experimental arm-upward",
@@ -3704,7 +3611,6 @@
       "several experimental studies",
       "this experimental approach",
       "experimental test",
-      "experimental study",
       "experimental laboratory",
       "measure experimental performance",
       "our experimental design",
@@ -3713,13 +3619,10 @@
       "experimental research",
       "during experimental tasks",
       "for experimental behavioral",
-      "experimental research",
       "randomized experimental design",
-      "experimental study",
       "experimental method",
       "experimental settings",
       "each experimental condition",
-      "experimental setup",
       "primary experimental task",
       "experimental validation",
       "support experimental control",
@@ -3735,7 +3638,6 @@
       "experimental manipulations",
       "experimental mobile",
       "experimental groups",
-      "experimental conditions",
       "experimental results",
       "experimental criteria",
       "balance experimental overhead",
@@ -3778,26 +3680,21 @@
       "all experimental configuration",
       "experimental practices",
       "experimental noise",
-      "experimental setting",
       "experimental demonstration",
       "confidence experimental group",
       "experimental robotics",
       "experimental result",
       "experimental algorithmics",
-      "experimental algorithmics",
       "experimental verification",
       "experimental case",
       "per experimental trial",
       "consider experimental",
-      "experimental analysis",
       "experimental procedures",
       "experimental microarray",
       "varying experimental configuration",
       "experimental scenario",
       "experimental tools",
-      "experimental robotics",
       "experimental datasets",
-      "experimental trials",
       "experimental banner-hangin",
       "open experimental",
       "experimental running",
@@ -3820,19 +3717,15 @@
       "extended experimental section",
       "comprehensive experimental comparison",
       "multi-stage experimental workflow",
-      "experimental datasets",
       "critical experimental",
-      "experimental benchmarks",
       "experimental benchmarks",
       "experimental environments",
       "experimental metrics",
-      "experimental environments",
       "experimental mathematics",
       "experimental exploration",
       "many experimental adaptive",
       "other experimental configuration",
       "eliminating experimental bias",
-      "experimental algorithms",
       "experimental algorithms",
       "applications experimental",
       "final experimental dataset",
@@ -3842,7 +3735,6 @@
       "experimental computer",
       "compensated experimental deployment",
       "entire experimental stage",
-      "experimental results",
       "experimental scenarios",
       "similar experimental configuration",
       "important experimental phenomena",
@@ -3856,7 +3748,6 @@
       "experimental simulation",
       "time-series experimental",
       "reported experimental simulations",
-      "experimental simulation",
       "experimental factors",
       "experimental proofs",
       "experimental configuration",
@@ -3865,17 +3756,15 @@
       "total experimental cluster",
       "distributions experimental controls",
       "standard experimental compensation",
-      "experimental evaluation",
       "experimental observations",
       "experimental support",
       "private experimental",
       "inserts experimental framework",
       "experimental dataset",
       "anti-patterns experimental subjects",
-      "experimental verification",
       "count experimental configuration"
     ],
-    "exploratory": [
+    "Exploratory": [
       "an exploratory study",
       "qualitative exploratory analysis",
       "exploratory programming",
@@ -3922,7 +3811,6 @@
       "our exploratory approach",
       "largely exploratory individual",
       "exploratory coding",
-      "exploratory coding",
       "exploratory modeling",
       "studies exploratory system",
       "conducting exploratory ethnographic",
@@ -3945,7 +3833,7 @@
       "these exploratory results",
       "open-ended exploratory nature"
     ],
-    "formal": [
+    "Formal": [
       "formal aspects",
       "adequate formal mathematical",
       "engineering formal interaction",
@@ -3980,7 +3868,6 @@
       "coupling formal theory",
       "pairing formal modelling",
       "executable formal representations",
-      "formal process",
       "on formal modeling",
       "user formal models",
       "test formal hypotheses",
@@ -4054,13 +3941,11 @@
       "variance formal means",
       "formal crash-consistency",
       "synopsis formal representatio",
-      "formal verification-",
       "used formal verifi-",
       "formal worse",
       "rigorous formal memory",
       "formal parameters",
       "providing formal",
-      "formal definitions",
       "requires formal descriptions",
       "formal meaning",
       "formal problem",
@@ -4068,7 +3953,6 @@
       "derived formal entations",
       "formal theories",
       "minimized formal artifacts",
-      "formal verification",
       "main formal presentation",
       "break formal modular",
       "formal frameworks",
@@ -4085,7 +3969,7 @@
       "submissions formal guarantees",
       "automated formal synthesis"
     ],
-    "investigate": [
+    "Investigate": [
       "immediately investigate your",
       "that investigate quality",
       "systematically investigate",
@@ -4139,7 +4023,7 @@
       "investigate techniques",
       "investigate heterogeneous"
     ],
-    "investigative": [
+    "Investigative": [
       "clear investigative goal",
       "investigative goals",
       "incident investigative method",
@@ -4172,7 +4056,7 @@
       "subtle investigative problem",
       "investigative lens"
     ],
-    "mathemathical": [
+    "Mathemathical": [
       "via math into",
       "math errors",
       "computer-based math game",
@@ -4195,10 +4079,9 @@
       "with math act",
       "intel math kernel",
       "math coding",
-      "floating-point math",
       "rounded math libraries"
     ],
-    "normative": [
+    "Normative": [
       "normative based",
       "reproduce normative constraints",
       "normative frames",
@@ -4240,10 +4123,10 @@
       "previous normative efforts",
       "normative assumptions"
     ],
-    "problemOriented": [
+    "Problem Oriented": [
       "problem-oriented solutions"
     ],
-    "problemSolving": [
+    "Problem Solving": [
       "contextualised problem-solving",
       "creative problem-solving throughout",
       "decreased problem-solving transfer",
@@ -4267,7 +4150,6 @@
       "interpersonal problem-solving",
       "extensive problem-solving allows",
       "problem-solving procedures",
-      "problem-solving approaches",
       "problem-solving performances",
       "problem-solving skills",
       "emphasize problem-solving that",
@@ -4292,7 +4174,7 @@
       "distributed problem-solving activities",
       "learn problem-solving procedures"
     ],
-    "scientific": [
+    "Scientific": [
       "source scientific tools",
       "scientific approaches",
       "scientific programming",
@@ -4389,7 +4271,6 @@
       "scientific thinking",
       "scientific discipline",
       "typical scientific papers",
-      "scientific workflows",
       "scientific progress",
       "scientific rationality",
       "scientific achievement",
@@ -4426,7 +4307,6 @@
       "scientific diagrams",
       "scientific simulations",
       "scientific computation",
-      "scientific data",
       "scientific kernels",
       "scientific disciplines",
       "scientific reports",
@@ -4469,10 +4349,7 @@
       "scientific perception",
       "scientific rationalities",
       "scientific principles",
-      "scientific inquiry",
       "scientific stage",
-      "scientific reports",
-      "scientific disciplines",
       "our scientific domains",
       "collaborative scientific work",
       "reusing scientific data",
@@ -4489,7 +4366,7 @@
       "define scientific problem",
       "data-oriented scientific initiative"
     ],
-    "theoretical": [
+    "Theoretical": [
       "uncovering theoretical continuities",
       "theoretical understanding",
       "theoretical terms",
@@ -4554,7 +4431,6 @@
       "theoretical replication",
       "theoretical formulations",
       "significant theoretical basis",
-      "theoretical constructs ",
       "theoretical context",
       "theoretical modelings",
       "theoretical studies",
@@ -4562,7 +4438,6 @@
       "artifact theoretical",
       "detailed theoretical backup",
       "formal theoretical cache",
-      "theoretical latency",
       "theoretical latency",
       "investigates theoretical methods",
       "theoretical portion",
@@ -4584,7 +4459,6 @@
       "distinct theoretical computing",
       "interventions theoretical rationale",
       "theoretical achievability",
-      "theoretical lens",
       "these theoretical applications",
       "theoretical domains",
       "appropriate theoretical standards",
@@ -4615,7 +4489,6 @@
       "maintaining theoretical freedom",
       "theoretical assertion",
       "theoretical coding",
-      "theoretical explanations",
       "theoretical facets",
       "purely theoretical",
       "grounding theoretical principle",
@@ -4627,24 +4500,21 @@
       "theoretical deduction",
       "game theoretical settings",
       "theoretical resources",
-      "theoretical analysis",
       "early theoretical evidence",
       "generalized theoretical work",
       "provides theoretical",
       "between theoretical reality",
       "theoretical apparatus",
-      "theoretical frameworks",
       "provide theoretical conceptualizations ",
       "abstract theoretical definitions",
       "included theoretical works",
-      "theoretical research",
       "theoretical traditions",
       "their theoretical maxima",
       "theoretical conceptions"
     ]
   },
-  "secondaryProof": {
-    "proof": [
+  "Secondary Proof": {
+    "Proof": [
       "similar proof applies",
       "proof corresponds",
       "mathematical proof",
@@ -4668,7 +4538,6 @@
       "proof theory",
       "proof automation",
       "complete proof",
-      "proof system",
       "proof sketch",
       "proof establishing",
       "completeness proof encompasses",
@@ -4692,7 +4561,6 @@
       "proof level",
       "proof contexts",
       "proof instability",
-      "proof strategy",
       "conservativeness proof",
       "intermediate proof levels",
       "our proof proceeds",
@@ -4708,7 +4576,6 @@
       "concrete proof",
       "proof errors",
       "novel proof techniques",
-      "proof system",
       "sufficient proof to",
       "without proof",
       "basic proof illustrating",
@@ -4722,10 +4589,8 @@
       "safety proof",
       "proof obligation",
       "proof assistant",
-      "proof theory",
       "syntax-based proof",
       "systematic proof works",
-      "proof methods",
       "nontrivial proof step",
       "proof generalizes",
       "above proof also",
@@ -4793,7 +4658,6 @@
       "scheduling proof script",
       "proof structure",
       "standard proof tells",
-      "proof outline",
       "logic proof trees",
       "proof establishes",
       "specified proof radius",
@@ -4818,7 +4682,6 @@
       "analysis proof rvised",
       "corresponding proof",
       "coq proof assistant",
-      "proof fails",
       "proof summary",
       "construction proof",
       "during proof generation",
@@ -4848,13 +4711,13 @@
       "modular proof architectures",
       "put proof sketches"
     ],
-    "rebuttal": [
+    "Rebuttal": [
       "a rebuttal that",
       "rebuttal is"
     ]
   },
-  "purpose": {
-    "behavioral": [
+  "Purpose": {
+    "Behavioral": [
       "improving behavioral realism",
       "behavioral researchers",
       "with behavioral dynamics",
@@ -4890,7 +4753,6 @@
       "correlated behavioral information",
       "top-level behavioral refinement",
       "prove behavioral refinement",
-      "behavioral monitoring",
       "simple behavioral technique",
       "common behavioral aspect",
       "dna-inspired behavioral modeling",
@@ -4938,7 +4800,6 @@
       "behavioral disposition",
       "behavioral dynamics",
       "behavioral tendencies",
-      "behavioral tendencies",
       "less behavioral ambiguity",
       "documented behavioral guidelines",
       "studying behavioral inhibitions",
@@ -4974,7 +4835,6 @@
       "evolving behavioral specialization ",
       "behavioral variability",
       "behavioral processes",
-      "behavioral tasks",
       "automated behavioral synthesis",
       "sustainable behavioral compliance",
       "behavioral counseling",
@@ -5017,8 +4877,6 @@
       "comprehensible behavioral processes",
       "and behavioral data",
       "human behavioral pattern",
-      "behavioral norms",
-      "behavioral data",
       "experimental behavioral research",
       "about behavioral developments",
       "and behavioral interviews",
@@ -5031,7 +4889,7 @@
       "larger behavioral model",
       "behavioral indicators"
     ],
-    "critique": [
+    "Critique": [
       "postmodernist critique asserts",
       "critique might",
       "might critique",
@@ -5045,7 +4903,6 @@
       "their critique on",
       "open critique community",
       "critique analyzing",
-      "critique analyzing ",
       "then critique its",
       "please critique my",
       "critique evidence",
@@ -5063,7 +4920,7 @@
       "iterative critique over",
       "works critique specific"
     ],
-    "designScience": [
+    "Design Science": [
       "for design science research",
       "a design science paradigm",
       "task design science effect",
@@ -5075,7 +4932,7 @@
       "design science methodology",
       "design science research"
     ],
-    "interpretive": [
+    "Interpretive": [
       "iterative interpretive process",
       "the interpretive influence",
       "signals interpretive convention",
@@ -5088,7 +4945,6 @@
       "understanding interpretive research",
       "effective interpretive labels",
       "of interpretive frameworks",
-      "interpretive models",
       "interpretive models",
       "maintaining interpretive flexibility",
       "their interpretive reasoning",
@@ -5109,8 +4965,8 @@
       "applied interpretive theories"
     ]
   },
-  "validationResult": {
-    "costEffectiveness": [
+  "Validation Result": {
+    "Cost Effectiveness": [
       "the cost-effectiveness of",
       "maximizing cost-effectiveness within",
       "and cost-effectiveness for",
@@ -5127,7 +4983,7 @@
       "satisfactory cost-effectiveness",
       "our cost-effectiveness assessment"
     ],
-    "effectiveness": [
+    "Effectiveness": [
       "final effectiveness metric",
       "signal effectiveness",
       "effectiveness against",
@@ -5188,7 +5044,7 @@
       "my effectiveness on the",
       "effectiveness depends"
     ],
-    "efficiency": [
+    "Efficiency": [
       "power efficiency power",
       "provide efficiency evaluations",
       "read efficiency even",
@@ -5359,7 +5215,7 @@
       "charging efficiency predominantly",
       "surprising efficiency improvements"
     ],
-    "operationalization": [
+    "Operationalization": [
       "encourage operationalization through",
       "the operationalization described",
       "its operationalization according",
@@ -5370,7 +5226,7 @@
       "an operationalization of",
       "diferent operationalization for"
     ],
-    "usability": [
+    "Usability": [
       "usability standards",
       "translating usability questionnaires ",
       "short usability onnaire",
@@ -5452,7 +5308,6 @@
       "usability methods",
       "understanding usability",
       "a usability study",
-      "usability testing",
       "poor usability due",
       "into usability findings",
       "usability for",
@@ -5490,14 +5345,12 @@
       "evaluating usability",
       "do usability evaluators",
       "study usability professionals",
-      "usability engineering",
       "systems usability is",
       "simple usability issues",
       "adaptation usability events",
       "api usability versus",
       "regarding usability addressed",
       "discount usability techniques",
-      "usability engineering",
       "over usability goals",
       "traditional usability survey",
       "documenting usability feedback",
@@ -5511,236 +5364,176 @@
       "missing usability problems"
     ]
   },
-  "validationStrategy": {
-    "pilot": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+  "Validation Strategy": {
+    "Pilot": [
+      "pilot study",
+      "pilot studies",
+      "pilot experiment",
+      "pilot experiments",
+      "pilot testing",
+      "estudo piloto",
+      "teste piloto"
     ],
-    "comparative": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Comparative": [
+      "comparative study",
+      "comparative studies",
+      "comparative evaluation",
+      "comparative analysis",
+      "estudo comparativo",
+      "avaliação comparativa",
+      "análise comparativa"
     ],
-    "protocolAnalysis": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Protocol Analysis": [
+      "protocol analysis",
+      "verbal protocol coding",
+      "think aloud protocol",
+      "análise de protocolo",
+      "protocolo de pensar em voz alta"
     ],
-    "observational": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Observational": [
+      "observational study",
+      "observational studies",
+      "non participant observation",
+      "naturalistic observation",
+      "estudo observacional",
+      "observação não participante"
     ],
-    "projectMonitoring": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Project Monitoring": [
+      "project monitoring",
+      "milestone tracking",
+      "project progress tracking",
+      "monitoramento do projeto",
+      "monitoramento de projetos",
+      "acompanhamento do projeto"
     ],
-    "metaAnalysis": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Meta Analysis": [
+      "meta analysis",
+      "meta analyses",
+      "metaanalysis",
+      "meta análise",
+      "metanálise"
     ],
-    "literatureReview": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Literature Review": [
+      "literature review",
+      "literature reviews",
+      "systematic review",
+      "systematic reviews",
+      "revisão de literatura",
+      "revisão da literatura",
+      "revisão sistemática"
     ],
-    "hermeneutics": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Hermeneutics": [
+      "hermeneutic analysis",
+      "hermeneutic interpretation",
+      "hermeneutic approach",
+      "análise hermenêutica",
+      "interpretação hermenêutica"
     ],
-    "phenomenology": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Phenomenology": [
+      "phenomenological study",
+      "phenomenological research",
+      "phenomenological analysis",
+      "estudo fenomenológico",
+      "análise fenomenológica"
     ],
-    "experiment": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Experiment": [
+      "controlled experiment",
+      "controlled experiments",
+      "randomized trial",
+      "randomised trial",
+      "factorial experiment",
+      "experimento controlado",
+      "ensaio randomizado",
+      "experimento fatorial"
     ],
-    "applicationAndInstrument": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Application And Instrument": [
+      "application of the instrument",
+      "instrument validation",
+      "validation of the instrument",
+      "instrument calibration",
+      "aplicação do instrumento",
+      "validação do instrumento",
+      "calibração do instrumento"
     ],
-    "community": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Community": [
+      "community based evaluation",
+      "community based study",
+      "community based participatory research",
+      "community assessment",
+      "avaliação comunitária",
+      "estudo comunitário"
     ],
-    "caseControl": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Case Control": [
+      "case control study",
+      "case control studies",
+      "case referent study",
+      "estudo caso controle",
+      "estudo de caso controle"
     ],
-    "discourseAnalysis": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Discourse Analysis": [
+      "discourse analysis",
+      "discourse analytic approach",
+      "análise do discurso",
+      "análise de discurso"
     ],
-    "conceptualAnalysis": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Conceptual Analysis": [
+      "conceptual analysis",
+      "concept analysis",
+      "análise conceitual",
+      "análise de conceito"
     ],
-    "staticAnalysis": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Static Analysis": [
+      "static analysis",
+      "static code analysis",
+      "static program analysis",
+      "análise estática"
     ],
-    "dynamicAnalysis": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Dynamic Analysis": [
+      "dynamic analysis",
+      "dynamic program analysis",
+      "dynamic code analysis",
+      "análise dinâmica"
     ],
-    "mathematicalProof": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Mathematical Proof": [
+      "mathematical proof",
+      "mathematical proofs",
+      "proof by induction",
+      "proof by contradiction",
+      "demonstração matemática",
+      "prova por indução",
+      "prova por contradição"
     ],
-    "groundedTheory": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Grounded Theory": [
+      "grounded theory",
+      "teoria fundamentada nos dados",
+      "teoria fundamentada em dados"
     ],
-    "replication": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Replication": [
+      "replication study",
+      "replication studies",
+      "direct replication",
+      "conceptual replication",
+      "independent replication",
+      "estudo de replicação",
+      "replicação independente"
     ],
-    "caseStudy": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Case Study": [
+      "case study",
+      "case studies",
+      "estudo de caso",
+      "estudos de caso"
     ],
-    "actionResearch": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Action Research": [
+      "action research",
+      "pesquisa ação",
+      "investigação ação"
     ],
-    "secondaryData": [
-      "applied",
-      "can be applied to the field",
-      "being applied to",
-      "applied computing",
-      "models applied with",
-      "we applied",
-      "authors applied",
-      "applied data"
+    "Secondary Data": [
+      "secondary data analysis",
+      "analysis of secondary data",
+      "secondary data sources",
+      "análise de dados secundários",
+      "fontes de dados secundários"
     ]
   }
 }
